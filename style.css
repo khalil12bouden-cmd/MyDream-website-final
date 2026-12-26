@@ -950,3 +950,13 @@ input:focus-visible { outline: 2px solid #f0abfc; outline-offset: 2px; }
 .slide.on { opacity: 1; visibility: visible; transform: none; }
 .hero-art .slide-photo { width: 380px; height: 260px; object-fit: contain; background: #f5f5f5; border-radius: 18px; -webkit-mask-image: none; mask-image: none; }
 .hero-dots span { cursor: pointer; }
+
+/* Page d'aide */
+a.help-pill { color: #ffffff; }
+.help-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
+.help-card { padding: 22px; border: 1px solid rgba(168, 85, 247, .4); border-radius: 16px; background: linear-gradient(180deg, #17163a, #101030); }
+.help-card h2 { margin: 0 0 10px; font-size: 17px; color: #f0abfc; }
+.help-card p { font-size: 13.5px; line-height: 1.7; color: #d6d1f5; }
+.help-card a:not(.btn) { color: #e879f9; font-weight: 600; }
+.qr-box { display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center; }
+.qr-box img { border-radius: 12px; background: #ffffff; }
